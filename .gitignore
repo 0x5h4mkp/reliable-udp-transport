@@ -1,0 +1,19 @@
+# build output
+*.class
+*.o
+a.out
+*.tar
+*.tar.gz
+
+# test inputs and outputs (regenerate with the commands in README.md)
+*.bin
+output/
+*.received
+*.log
+
+# editor / OS junk
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+__pycache__/
